@@ -1,0 +1,193 @@
+{
+  "commands": [
+    {
+      "name": "play",
+      "category": "music",
+      "description": "Phát nhạc từ YouTube hoặc tìm kiếm theo tên bài hát",
+      "usage": "$play [tên bài hát/URL]",
+      "permissions": ["Connect", "Speak"]
+    },
+    {
+      "name": "stop",
+      "category": "music",
+      "description": "Dừng phát nhạc và xóa hàng chờ",
+      "usage": "$stop",
+      "permissions": ["Connect", "Speak"]
+    },
+    {
+      "name": "skip",
+      "category": "music", 
+      "description": "Bỏ qua bài hát hiện tại",
+      "usage": "$skip",
+      "permissions": ["Connect", "Speak"]
+    },
+    {
+      "name": "queue",
+      "category": "music",
+      "description": "Xem danh sách chờ bài hát",
+      "usage": "$queue",
+      "permissions": []
+    },
+    {
+      "name": "volume",
+      "category": "music",
+      "description": "Điều chỉnh âm lượng (0-200%)",
+      "usage": "$volume [1-200]",
+      "permissions": ["Connect", "Speak"]
+    },
+    {
+      "name": "loop",
+      "category": "music",
+      "description": "Bật/tắt chế độ lặp lại",
+      "usage": "$loop",
+      "permissions": ["Connect", "Speak"]
+    },
+    {
+      "name": "nowplaying",
+      "category": "music",
+      "description": "Xem thông tin bài hát đang phát",
+      "usage": "$nowplaying",
+      "permissions": []
+    },
+    {
+      "name": "ping",
+      "category": "utility",
+      "description": "Kiểm tra độ trễ của bot",
+      "usage": "$ping",
+      "permissions": []
+    },
+    {
+      "name": "help",
+      "category": "utility",
+      "description": "Hiển thị danh sách lệnh",
+      "usage": "$help",
+      "permissions": []
+    },
+    {
+      "name": "setprefix",
+      "category": "utility",
+      "description": "Thay đổi prefix của bot",
+      "usage": "$setprefix [prefix mới]",
+      "permissions": ["Administrator"]
+    },
+    {
+      "name": "info",
+      "category": "utility",
+      "description": "Xem thông tin về bot",
+      "usage": "$info",
+      "permissions": []
+    },
+    {
+      "name": "clear",
+      "category": "moderation",
+      "description": "Xóa tin nhắn trong kênh",
+      "usage": "$clear [số lượng]",
+      "permissions": ["ManageMessages"]
+    },
+    {
+      "name": "ban",
+      "category": "moderation",
+      "description": "Cấm thành viên khỏi server",
+      "usage": "$ban [@user] [lý do]",
+      "permissions": ["BanMembers"]
+    },
+    {
+      "name": "kick",
+      "category": "moderation",
+      "description": "Đuổi thành viên khỏi server",
+      "usage": "$kick [@user] [lý do]",
+      "permissions": ["KickMembers"]
+    },
+    {
+      "name": "mute",
+      "category": "moderation",
+      "description": "Tắt tiếng thành viên",
+      "usage": "$mute [@user] [thời gian]",
+      "permissions": ["MuteMembers"]
+    },
+    {
+      "name": "setwelcome",
+      "category": "automation",
+      "description": "Thiết lập kênh chào mừng",
+      "usage": "$setwelcome [#channel]",
+      "permissions": ["Administrator"]
+    },
+    {
+      "name": "setgoodbye",
+      "category": "automation", 
+      "description": "Thiết lập kênh tạm biệt",
+      "usage": "$setgoodbye [#channel]",
+      "permissions": ["Administrator"]
+    },
+    {
+      "name": "setwelcomerole",
+      "category": "automation",
+      "description": "Thiết lập role chào mừng",
+      "usage": "$setwelcomerole [@role]",
+      "permissions": ["Administrator"]
+    },
+    {
+      "name": "setbirthday",
+      "category": "automation",
+      "description": "Thiết lập ngày sinh nhật",
+      "usage": "$setbirthday [DD-MM]",
+      "permissions": []
+    },
+    {
+      "name": "setbirthdaychannel",
+      "category": "automation",
+      "description": "Thiết lập kênh thông báo sinh nhật",
+      "usage": "$setbirthdaychannel [#channel]",
+      "permissions": ["Administrator"]
+    },
+    {
+      "name": "setschedulechannel",
+      "category": "automation",
+      "description": "Thiết lập kênh tin nhắn tự động",
+      "usage": "$setschedulechannel [#channel]",
+      "permissions": ["Administrator"]
+    },
+    {
+      "name": "poll",
+      "category": "fun",
+      "description": "Tạo bình chọn",
+      "usage": "$poll [câu hỏi]",
+      "permissions": []
+    },
+    {
+      "name": "weather",
+      "category": "utility",
+      "description": "Xem thông tin thời tiết",
+      "usage": "$weather [thành phố]",
+      "permissions": []
+    },
+    {
+      "name": "translate",
+      "category": "utility",
+      "description": "Dịch văn bản",
+      "usage": "$translate [ngôn ngữ] [văn bản]",
+      "permissions": []
+    },
+    {
+      "name": "userinfo",
+      "category": "utility",
+      "description": "Xem thông tin người dùng",
+      "usage": "$userinfo [@user]",
+      "permissions": []
+    },
+    {
+      "name": "serverinfo",
+      "category": "utility",
+      "description": "Xem thông tin server",
+      "usage": "$serverinfo",
+      "permissions": []
+    },
+    {
+      "name": "avatar",
+      "category": "utility",
+      "description": "Xem avatar người dùng",
+      "usage": "$avatar [@user]",
+      "permissions": []
+    }
+  ]
+}
